@@ -26,8 +26,10 @@ db.events: {
 _______________________________________________________________________
 db.users: {
 * name: string
+* role: string
 * contact: Object
 * usedVacation: number
+* availableSickLeave/halfSickLeave: number
 * workedInfo: [{
 * * year: number
 * * months [{
