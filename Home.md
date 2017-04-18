@@ -11,7 +11,7 @@ db.hollidays: {
 * months [{
 * * month: number
 * * hollidays: [Date, Date,...]
-* * totalWorkingDays: number} , {...}, {...}, ...]
+* * totalWorkingDays: number} , {...}, {...}, ...}]
 }
 _______________________________________________________________________
 db.events: {
@@ -35,5 +35,6 @@ db.users: {
 * * months [{
 * * * month: number
 * * * actualWorkedDays: number} , {...}, {...}, ...]
+* * , ...}]
 * events:[{db.Events.id, status}, {...}, {...}]
 }
