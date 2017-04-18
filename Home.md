@@ -35,6 +35,6 @@ db.users: {
 * * months [{
 * * * month: number
 * * * actualWorkedDays: number} , {...}, {...}, ...]
-* * , ...}]
+* * }, ...]
 * events:[{db.Events.id, status}, {...}, {...}]
 }
